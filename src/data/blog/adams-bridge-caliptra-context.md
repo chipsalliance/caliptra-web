@@ -92,9 +92,9 @@ The useful distinction is not "the paper is wrong" versus "every deployment is
 compromised." The paper reports a physical key-recovery method with a particular
 access model. However, the demonstrated repeated-key attack does not apply to
 correctly enforced single-use deployments as documented in Adams Bridge spec and
-how ABR is used in Caliptra; integrations permitting repeated attacker-controlled
-decapsulations under one secret must assess their exposure. Other side-channel
-and fault attacks require separate analysis.
+how Adams Bridge is used in Caliptra; integrations permitting repeated
+attacker-controlled decapsulations under one secret must assess their exposure.
+Other side-channel and fault attacks require separate analysis.
 
 ## Sources
 
