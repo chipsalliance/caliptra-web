@@ -31,7 +31,7 @@
       ],
       "buttons": [
         { "text": "Explore Root of Trust for SoCs", "url": "https://github.com/chipsalliance/Caliptra", "primary": true },
-        { "text": "Technical Details", "url": "/caliptra-web/docs.html", "primary": false }
+        { "text": "Technical Details", "url": "/caliptra-web/docs/", "primary": false }
       ],
       "image": "/caliptra-web/images/home/item.svg",
       "reverse": false
